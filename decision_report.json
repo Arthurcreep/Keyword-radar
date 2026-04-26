@@ -1,173 +1,129 @@
 [
   {
-    "niche": "travel",
-    "baseTopic": "cheap flights",
-    "count": 138,
-    "avgRank": 6.16,
-    "decisionScore": 7.98,
+    "niche": "crypto",
+    "baseTopic": "crypto wallet",
+    "count": 117,
+    "avgRank": 8.7,
+    "decisionScore": 9.36,
     "modifiers": [
-      "general",
-      "google maps",
-      "usa domestic",
-      "xna denver",
-      "xna orlando",
-      "queenstown auckland",
-      "sydney melbourne",
-      "sri lanka",
-      "madeira",
-      "united airlines",
-      "toronto vancouver",
-      "xmas day",
-      "out columbus ohio",
-      "from perth",
-      "europe thailand"
+      "offline",
+      "hard",
+      "non custodial",
+      "no verification",
+      "online",
+      "manager",
+      "no kyc",
+      "norway",
+      "linux",
+      "login",
+      "japan",
+      "nz",
+      "ledger",
+      "mac",
+      "mexico"
     ],
     "topKeywords": [
       {
-        "id": 22583,
-        "query": "cheap flights near me",
-        "rank": 9.1,
-        "opportunityScore": 14,
-        "commercialScore": 5,
-        "competitionScore": 4,
-        "modifier": "general"
-      },
-      {
-        "id": 22623,
-        "query": "cheap flights reviews",
+        "id": 35325,
+        "query": "best crypto wallet offline",
         "rank": 8.7,
         "opportunityScore": 13,
         "commercialScore": 5,
         "competitionScore": 3,
-        "modifier": "general"
+        "modifier": "offline"
       },
       {
-        "id": 22445,
-        "query": "cheap flights app",
-        "rank": 8.3,
-        "opportunityScore": 12,
+        "id": 35257,
+        "query": "best crypto wallet hard",
+        "rank": 8.7,
+        "opportunityScore": 13,
         "commercialScore": 5,
-        "competitionScore": 2,
-        "modifier": "general"
+        "competitionScore": 3,
+        "modifier": "hard"
       },
       {
-        "id": 22591,
-        "query": "cheap flights on google maps",
-        "rank": 6.5,
-        "opportunityScore": 11,
-        "commercialScore": 3,
-        "competitionScore": 5,
-        "modifier": "google maps"
-      },
-      {
-        "id": 22652,
-        "query": "cheap flights usa domestic",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "usa domestic"
-      }
-    ]
-  },
-  {
-    "niche": "education",
-    "baseTopic": "online courses",
-    "count": 97,
-    "avgRank": 6.65,
-    "decisionScore": 7.97,
-    "modifiers": [
-      "person",
-      "general",
-      "australia",
-      "classroom learning",
-      "you can do at home",
-      "yorku 2025",
-      "york university",
-      "certification",
-      "jersey channel islands",
-      "alberta high school",
-      "xero nz",
-      "xray tech",
-      "you can put your cv",
-      "medical students",
-      "social media management"
-    ],
-    "topKeywords": [
-      {
-        "id": 5176,
-        "query": "online courses vs in person",
-        "rank": 9.5,
-        "opportunityScore": 15,
+        "id": 35320,
+        "query": "best crypto wallet non custodial",
+        "rank": 8.7,
+        "opportunityScore": 13,
         "commercialScore": 5,
-        "competitionScore": 5,
-        "modifier": "person"
+        "competitionScore": 3,
+        "modifier": "non custodial"
       },
       {
-        "id": 5098,
-        "query": "online courses near me",
-        "rank": 9.5,
-        "opportunityScore": 15,
+        "id": 35322,
+        "query": "best crypto wallet no verification",
+        "rank": 8.7,
+        "opportunityScore": 13,
         "commercialScore": 5,
-        "competitionScore": 5,
-        "modifier": "general"
+        "competitionScore": 3,
+        "modifier": "no verification"
       },
       {
-        "id": 4967,
-        "query": "online courses australia review",
-        "rank": 9.5,
-        "opportunityScore": 15,
+        "id": 35324,
+        "query": "best crypto wallet online",
+        "rank": 8.7,
+        "opportunityScore": 13,
         "commercialScore": 5,
-        "competitionScore": 5,
-        "modifier": "australia"
-      },
-      {
-        "id": 5177,
-        "query": "online courses vs classroom learning",
-        "rank": 9.5,
-        "opportunityScore": 15,
-        "commercialScore": 5,
-        "competitionScore": 5,
-        "modifier": "classroom learning"
-      },
-      {
-        "id": 5143,
-        "query": "online courses reviews",
-        "rank": 9.1,
-        "opportunityScore": 14,
-        "commercialScore": 5,
-        "competitionScore": 4,
-        "modifier": "general"
+        "competitionScore": 3,
+        "modifier": "online"
       }
     ]
   },
   {
     "niche": "finance",
     "baseTopic": "budgeting apps",
-    "count": 86,
-    "avgRank": 6.47,
-    "decisionScore": 7.76,
+    "count": 75,
+    "avgRank": 8.71,
+    "decisionScore": 8.98,
     "modifiers": [
+      "tools managing your finances",
+      "like mint",
+      "mac",
       "2025",
+      "like rocket money",
+      "the uk",
+      "teens",
+      "south africa",
+      "australia",
       "general",
-      "uk",
-      "germany",
-      "young adults",
-      "europe",
-      "youtube",
-      "spreadsheets",
-      "excel",
-      "ynab",
-      "kenya",
-      "nz",
-      "kids",
-      "couples",
-      "price comparison"
+      "students",
+      "ipad",
+      "laptop",
+      "adhd",
+      "iphone"
     ],
     "topKeywords": [
       {
-        "id": 14223,
-        "query": "best budgeting apps 2025",
+        "id": 34693,
+        "query": "best budgeting apps and tools for managing your finances",
+        "rank": 9.1,
+        "opportunityScore": 14,
+        "commercialScore": 5,
+        "competitionScore": 4,
+        "modifier": "tools managing your finances"
+      },
+      {
+        "id": 34790,
+        "query": "best budgeting apps like mint",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "like mint"
+      },
+      {
+        "id": 34800,
+        "query": "best budgeting apps mac",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "mac"
+      },
+      {
+        "id": 34773,
+        "query": "best budgeting apps in 2025",
         "rank": 8.7,
         "opportunityScore": 13,
         "commercialScore": 5,
@@ -175,683 +131,110 @@
         "modifier": "2025"
       },
       {
-        "id": 14217,
-        "query": "budgeting apps best reddit",
+        "id": 34793,
+        "query": "best budgeting apps like rocket money",
         "rank": 8.7,
         "opportunityScore": 13,
         "commercialScore": 5,
         "competitionScore": 3,
-        "modifier": "general"
-      },
-      {
-        "id": 14390,
-        "query": "best budgeting apps uk free",
-        "rank": 8.7,
-        "opportunityScore": 13,
-        "commercialScore": 5,
-        "competitionScore": 3,
-        "modifier": "uk"
-      },
-      {
-        "id": 14224,
-        "query": "best budgeting apps uk",
-        "rank": 8.7,
-        "opportunityScore": 13,
-        "commercialScore": 5,
-        "competitionScore": 3,
-        "modifier": "uk"
-      },
-      {
-        "id": 14274,
-        "query": "best budgeting apps germany",
-        "rank": 8.7,
-        "opportunityScore": 13,
-        "commercialScore": 5,
-        "competitionScore": 3,
-        "modifier": "germany"
-      }
-    ]
-  },
-  {
-    "niche": "crypto",
-    "baseTopic": "crypto wallet",
-    "count": 83,
-    "avgRank": 6.17,
-    "decisionScore": 7.55,
-    "modifiers": [
-      "address",
-      "xrp",
-      "hardware",
-      "general",
-      "apple pay",
-      "desktop",
-      "crypto exchange",
-      "exchange",
-      "buy",
-      "hard drive",
-      "how open",
-      "history tracker",
-      "generator balance",
-      "how it works",
-      "beginners"
-    ],
-    "topKeywords": [
-      {
-        "id": 12972,
-        "query": "crypto wallet vs address",
-        "rank": 8.7,
-        "opportunityScore": 13,
-        "commercialScore": 5,
-        "competitionScore": 3,
-        "modifier": "address"
-      },
-      {
-        "id": 12994,
-        "query": "best crypto wallet xrp",
-        "rank": 8.7,
-        "opportunityScore": 13,
-        "commercialScore": 5,
-        "competitionScore": 3,
-        "modifier": "xrp"
-      },
-      {
-        "id": 12828,
-        "query": "crypto wallet hardware best",
-        "rank": 8.7,
-        "opportunityScore": 13,
-        "commercialScore": 5,
-        "competitionScore": 3,
-        "modifier": "hardware"
-      },
-      {
-        "id": 12891,
-        "query": "crypto wallet near me",
-        "rank": 8.7,
-        "opportunityScore": 13,
-        "commercialScore": 5,
-        "competitionScore": 3,
-        "modifier": "general"
-      },
-      {
-        "id": 12767,
-        "query": "crypto wallet best",
-        "rank": 8.3,
-        "opportunityScore": 12,
-        "commercialScore": 5,
-        "competitionScore": 2,
-        "modifier": "general"
+        "modifier": "like rocket money"
       }
     ]
   },
   {
     "niche": "education",
-    "baseTopic": "coding courses",
-    "count": 27,
-    "avgRank": 7.55,
-    "decisionScore": 7.43,
-    "modifiers": [
-      "kids",
-      "general",
-      "vibe",
-      "offline",
-      "ai",
-      "youtube",
-      "beginners",
-      "prices",
-      "cape town",
-      "after 12th science",
-      "after 10th",
-      "at unisa",
-      "after 12th",
-      "after 12th commerce",
-      "by google"
-    ],
-    "topKeywords": [
-      {
-        "id": 17091,
-        "query": "coding courses for kids near me",
-        "rank": 9.5,
-        "opportunityScore": 15,
-        "commercialScore": 5,
-        "competitionScore": 5,
-        "modifier": "kids"
-      },
-      {
-        "id": 17163,
-        "query": "coding courses near me",
-        "rank": 9.5,
-        "opportunityScore": 15,
-        "commercialScore": 5,
-        "competitionScore": 5,
-        "modifier": "general"
-      },
-      {
-        "id": 17205,
-        "query": "best vibe coding courses reddit",
-        "rank": 9.5,
-        "opportunityScore": 15,
-        "commercialScore": 5,
-        "competitionScore": 5,
-        "modifier": "vibe"
-      },
-      {
-        "id": 17178,
-        "query": "coding courses offline near me",
-        "rank": 9.5,
-        "opportunityScore": 15,
-        "commercialScore": 5,
-        "competitionScore": 5,
-        "modifier": "offline"
-      },
-      {
-        "id": 17206,
-        "query": "best ai coding courses reddit",
-        "rank": 9.5,
-        "opportunityScore": 15,
-        "commercialScore": 5,
-        "competitionScore": 5,
-        "modifier": "ai"
-      }
-    ]
-  },
-  {
-    "niche": "health",
-    "baseTopic": "mental health apps",
-    "count": 65,
-    "avgRank": 6.3,
-    "decisionScore": 7.42,
-    "modifiers": [
-      "young people",
-      "general",
-      "young adults",
-      "ios",
-      "android",
-      "uk",
-      "ai",
-      "kids",
-      "like finch",
-      "kaiser",
-      "kostenlose",
-      "japan",
-      "nigeria",
-      "the philippines",
-      "australia"
-    ],
-    "topKeywords": [
-      {
-        "id": 15590,
-        "query": "best mental health apps for young people",
-        "rank": 8.7,
-        "opportunityScore": 13,
-        "commercialScore": 5,
-        "competitionScore": 3,
-        "modifier": "young people"
-      },
-      {
-        "id": 15393,
-        "query": "best mental health apps free",
-        "rank": 8.7,
-        "opportunityScore": 13,
-        "commercialScore": 5,
-        "competitionScore": 3,
-        "modifier": "general"
-      },
-      {
-        "id": 15591,
-        "query": "best mental health apps for young adults",
-        "rank": 8.7,
-        "opportunityScore": 13,
-        "commercialScore": 5,
-        "competitionScore": 3,
-        "modifier": "young adults"
-      },
-      {
-        "id": 15394,
-        "query": "best mental health apps reddit",
-        "rank": 8.7,
-        "opportunityScore": 13,
-        "commercialScore": 5,
-        "competitionScore": 3,
-        "modifier": "general"
-      },
-      {
-        "id": 15395,
-        "query": "best mental health apps ios",
-        "rank": 8.7,
-        "opportunityScore": 13,
-        "commercialScore": 5,
-        "competitionScore": 3,
-        "modifier": "ios"
-      }
-    ]
-  },
-  {
-    "niche": "education",
-    "baseTopic": "language apps",
-    "count": 6,
-    "avgRank": 8.5,
-    "decisionScore": 6.79,
-    "modifiers": [
-      "german",
-      "japanese",
-      "korean",
-      "general",
-      "price comparison"
-    ],
-    "topKeywords": [
-      {
-        "id": 17333,
-        "query": "best language apps german",
-        "rank": 8.7,
-        "opportunityScore": 13,
-        "commercialScore": 5,
-        "competitionScore": 3,
-        "modifier": "german"
-      },
-      {
-        "id": 17361,
-        "query": "best language apps japanese",
-        "rank": 8.7,
-        "opportunityScore": 13,
-        "commercialScore": 5,
-        "competitionScore": 3,
-        "modifier": "japanese"
-      },
-      {
-        "id": 17370,
-        "query": "best language apps korean",
-        "rank": 8.7,
-        "opportunityScore": 13,
-        "commercialScore": 5,
-        "competitionScore": 3,
-        "modifier": "korean"
-      },
-      {
-        "id": 17425,
-        "query": "language apps reviews",
-        "rank": 8.3,
-        "opportunityScore": 12,
-        "commercialScore": 5,
-        "competitionScore": 2,
-        "modifier": "general"
-      },
-      {
-        "id": 17280,
-        "query": "language apps best",
-        "rank": 8.3,
-        "opportunityScore": 12,
-        "commercialScore": 5,
-        "competitionScore": 2,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "education",
-    "baseTopic": "language exchange",
+    "baseTopic": "web development courses",
     "count": 4,
-    "avgRank": 8.3,
-    "decisionScore": 6.38,
+    "avgRank": 9.5,
+    "decisionScore": 7.1,
     "modifiers": [
-      "general"
+      "quora",
+      "udemy",
+      "youtube"
     ],
     "topKeywords": [
       {
-        "id": 17310,
-        "query": "language exchange apps reddit",
-        "rank": 8.3,
-        "opportunityScore": 12,
+        "id": 35134,
+        "query": "best web development courses quora",
+        "rank": 9.5,
+        "opportunityScore": 15,
         "commercialScore": 5,
-        "competitionScore": 2,
-        "modifier": "general"
+        "competitionScore": 5,
+        "modifier": "quora"
       },
       {
-        "id": 17311,
-        "query": "language exchange apps free",
-        "rank": 8.3,
-        "opportunityScore": 12,
+        "id": 35140,
+        "query": "best web development courses udemy",
+        "rank": 9.5,
+        "opportunityScore": 15,
         "commercialScore": 5,
-        "competitionScore": 2,
-        "modifier": "general"
+        "competitionScore": 5,
+        "modifier": "udemy"
       },
       {
-        "id": 17312,
-        "query": "language exchange apps best",
-        "rank": 8.3,
-        "opportunityScore": 12,
+        "id": 35119,
+        "query": "best web development courses in udemy",
+        "rank": 9.5,
+        "opportunityScore": 15,
         "commercialScore": 5,
-        "competitionScore": 2,
-        "modifier": "general"
+        "competitionScore": 5,
+        "modifier": "udemy"
       },
       {
-        "id": 17316,
-        "query": "best language exchange apps reddit",
-        "rank": 8.3,
-        "opportunityScore": 12,
+        "id": 35158,
+        "query": "best web development courses youtube",
+        "rank": 9.5,
+        "opportunityScore": 15,
         "commercialScore": 5,
-        "competitionScore": 2,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "health",
-    "baseTopic": "fitness trackers",
-    "count": 17,
-    "avgRank": 6.41,
-    "decisionScore": 6.35,
-    "modifiers": [
-      "at buy",
-      "buy",
-      "jiu jitsu",
-      "2025",
-      "youtube",
-      "garmin fitbit",
-      "general",
-      "smartwatch",
-      "sale",
-      "smart ring",
-      "men's smartwatch",
-      "consumer reports",
-      "value",
-      "xiaomi",
-      "step tracker"
-    ],
-    "topKeywords": [
-      {
-        "id": 15598,
-        "query": "fitness trackers at best buy",
-        "rank": 8.7,
-        "opportunityScore": 13,
-        "commercialScore": 5,
-        "competitionScore": 3,
-        "modifier": "at buy"
-      },
-      {
-        "id": 15609,
-        "query": "fitness trackers best buy",
-        "rank": 8.7,
-        "opportunityScore": 13,
-        "commercialScore": 5,
-        "competitionScore": 3,
-        "modifier": "buy"
-      },
-      {
-        "id": 15679,
-        "query": "best fitness trackers for jiu jitsu",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "jiu jitsu"
-      },
-      {
-        "id": 15671,
-        "query": "best fitness trackers in 2025",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "2025"
-      },
-      {
-        "id": 15813,
-        "query": "best fitness trackers youtube",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
+        "competitionScore": 5,
         "modifier": "youtube"
       }
     ]
   },
   {
-    "niche": "finance",
-    "baseTopic": "personal loans",
-    "count": 22,
-    "avgRank": 5.9,
-    "decisionScore": 6.26,
-    "modifiers": [
-      "rates",
-      "apr",
-      "line credit",
-      "credit cards",
-      "debt consolidation",
-      "heloc",
-      "uk rates",
-      "interest rates",
-      "general",
-      "calculator",
-      "quick approval",
-      "pre approval",
-      "guaranteed approval bad credit",
-      "guaranteed approval",
-      "high approval rate"
-    ],
-    "topKeywords": [
-      {
-        "id": 13967,
-        "query": "personal loans best rates",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "rates"
-      },
-      {
-        "id": 13964,
-        "query": "personal loans best apr",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "apr"
-      },
-      {
-        "id": 14163,
-        "query": "personal loans vs line of credit",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "line credit"
-      },
-      {
-        "id": 14162,
-        "query": "personal loans vs credit cards",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "credit cards"
-      },
-      {
-        "id": 14166,
-        "query": "personal loans vs debt consolidation",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "debt consolidation"
-      }
-    ]
-  },
-  {
-    "niche": "finance",
-    "baseTopic": "stock trading",
-    "count": 14,
-    "avgRank": 6.21,
-    "decisionScore": 6.08,
-    "modifiers": [
-      "beginners course",
-      "courses",
-      "learning course",
-      "investing",
-      "jobs",
-      "crypto",
-      "x accounts",
-      "forex",
-      "options",
-      "general",
-      "youtubers",
-      "course",
-      "futures"
-    ],
-    "topKeywords": [
-      {
-        "id": 14727,
-        "query": "stock trading for beginners course",
-        "rank": 6.5,
-        "opportunityScore": 11,
-        "commercialScore": 3,
-        "competitionScore": 5,
-        "modifier": "beginners course"
-      },
-      {
-        "id": 14725,
-        "query": "stock trading free courses",
-        "rank": 6.5,
-        "opportunityScore": 11,
-        "commercialScore": 3,
-        "competitionScore": 5,
-        "modifier": "courses"
-      },
-      {
-        "id": 14780,
-        "query": "stock trading learning course",
-        "rank": 6.5,
-        "opportunityScore": 11,
-        "commercialScore": 3,
-        "competitionScore": 5,
-        "modifier": "learning course"
-      },
-      {
-        "id": 14698,
-        "query": "stock trading courses free",
-        "rank": 6.5,
-        "opportunityScore": 11,
-        "commercialScore": 3,
-        "competitionScore": 5,
-        "modifier": "courses"
-      },
-      {
-        "id": 14872,
-        "query": "stock trading vs investing",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "investing"
-      }
-    ]
-  },
-  {
-    "niche": "health",
-    "baseTopic": "weight loss supplements",
-    "count": 11,
-    "avgRank": 6.37,
-    "decisionScore": 5.98,
-    "modifiers": [
-      "uk",
-      "japanese",
-      "general",
-      "japan",
-      "vitamin shoppe",
-      "5",
-      "cvs",
-      "without side effects"
-    ],
-    "topKeywords": [
-      {
-        "id": 5554,
-        "query": "best weight loss supplements uk reviews",
-        "rank": 9.1,
-        "opportunityScore": 14,
-        "commercialScore": 5,
-        "competitionScore": 4,
-        "modifier": "uk"
-      },
-      {
-        "id": 5444,
-        "query": "best japanese weight loss supplements",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "japanese"
-      },
-      {
-        "id": 5477,
-        "query": "weight loss supplements near me",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      },
-      {
-        "id": 5516,
-        "query": "weight loss supplements reviews",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      },
-      {
-        "id": 5436,
-        "query": "weight loss supplements japan reviews",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "japan"
-      }
-    ]
-  },
-  {
     "niche": "education",
-    "baseTopic": "language exchange japanese",
+    "baseTopic": "web development course",
     "count": 2,
-    "avgRank": 8.3,
-    "decisionScore": 5.93,
+    "avgRank": 9.5,
+    "decisionScore": 6.65,
     "modifiers": [
-      "language exchange japanese"
+      "general",
+      "udemy"
     ],
     "topKeywords": [
       {
-        "id": 17363,
-        "query": "best language exchange apps japanese",
-        "rank": 8.3,
-        "opportunityScore": 12,
+        "id": 35136,
+        "query": "reddit best web development course",
+        "rank": 9.5,
+        "opportunityScore": 15,
         "commercialScore": 5,
-        "competitionScore": 2,
-        "modifier": "language exchange japanese"
+        "competitionScore": 5,
+        "modifier": "general"
       },
       {
-        "id": 17365,
-        "query": "language exchange apps japanese",
-        "rank": 8.3,
-        "opportunityScore": 12,
+        "id": 35144,
+        "query": "best web development course udemy reddit",
+        "rank": 9.5,
+        "opportunityScore": 15,
         "commercialScore": 5,
-        "competitionScore": 2,
-        "modifier": "language exchange japanese"
+        "competitionScore": 5,
+        "modifier": "udemy"
       }
     ]
   },
   {
     "niche": "health",
     "baseTopic": "mental health journal",
-    "count": 3,
-    "avgRank": 7.7,
-    "decisionScore": 5.82,
+    "count": 4,
+    "avgRank": 8.7,
+    "decisionScore": 6.62,
     "modifiers": [
       "general"
     ],
     "topKeywords": [
       {
-        "id": 15473,
-        "query": "best free mental health journal apps",
+        "id": 34984,
+        "query": "best mental health journal app free",
         "rank": 8.7,
         "opportunityScore": 13,
         "commercialScore": 5,
@@ -868,40 +251,923 @@
         "modifier": "general"
       },
       {
-        "id": 15471,
-        "query": "free mental health journal apps",
-        "rank": 5.7,
-        "opportunityScore": 9,
-        "commercialScore": 3,
+        "id": 34987,
+        "query": "best mental health journal app reddit",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      },
+      {
+        "id": 15473,
+        "query": "best free mental health journal apps",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
         "competitionScore": 3,
         "modifier": "general"
       }
     ]
   },
   {
-    "niche": "education",
-    "baseTopic": "language learning vietnamese",
-    "count": 1,
+    "niche": "travel",
+    "baseTopic": "flight booking discount",
+    "count": 4,
     "avgRank": 8.7,
-    "decisionScore": 5.82,
+    "decisionScore": 6.62,
     "modifiers": [
-      "language learning vietnamese"
+      "flight booking discount",
+      "general"
     ],
     "topKeywords": [
       {
-        "id": 17470,
-        "query": "best language learning apps vietnamese",
+        "id": 34685,
+        "query": "flight booking app with discount",
         "rank": 8.7,
         "opportunityScore": 13,
         "commercialScore": 5,
         "competitionScore": 3,
-        "modifier": "language learning vietnamese"
+        "modifier": "flight booking discount"
+      },
+      {
+        "id": 34681,
+        "query": "flight booking apps with discount",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "flight booking discount"
+      },
+      {
+        "id": 34529,
+        "query": "flight booking app discount",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "flight booking discount"
+      },
+      {
+        "id": 34522,
+        "query": "flight booking discount apps",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "health",
+    "baseTopic": "better mental health",
+    "count": 3,
+    "avgRank": 8.7,
+    "decisionScore": 6.42,
+    "modifiers": [
+      "better mental health"
+    ],
+    "topKeywords": [
+      {
+        "id": 35022,
+        "query": "better me mental health app review reddit",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "better mental health"
+      },
+      {
+        "id": 35017,
+        "query": "better me mental health app review",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "better mental health"
+      },
+      {
+        "id": 35020,
+        "query": "better me mental health app reviews",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "better mental health"
+      }
+    ]
+  },
+  {
+    "niche": "crypto",
+    "baseTopic": "crypto investment india",
+    "count": 3,
+    "avgRank": 8.7,
+    "decisionScore": 6.42,
+    "modifiers": [
+      "crypto investment india"
+    ],
+    "topKeywords": [
+      {
+        "id": 34184,
+        "query": "best crypto investment app in india",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "crypto investment india"
+      },
+      {
+        "id": 34186,
+        "query": "top crypto investment app in india",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "crypto investment india"
+      },
+      {
+        "id": 34135,
+        "query": "crypto investment best app in india",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "crypto investment india"
+      }
+    ]
+  },
+  {
+    "niche": "crypto",
+    "baseTopic": "crypto portfolio",
+    "count": 3,
+    "avgRank": 8.7,
+    "decisionScore": 6.42,
+    "modifiers": [
+      "coinstats",
+      "general",
+      "tracker"
+    ],
+    "topKeywords": [
+      {
+        "id": 34218,
+        "query": "coinstats crypto portfolio app review",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "coinstats"
+      },
+      {
+        "id": 34220,
+        "query": "best crypto portfolio app reddit",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      },
+      {
+        "id": 34123,
+        "query": "best crypto portfolio tracker app",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "tracker"
       }
     ]
   },
   {
     "niche": "education",
-    "baseTopic": "language mobile",
+    "baseTopic": "coding classes kids",
+    "count": 2,
+    "avgRank": 9.1,
+    "decisionScore": 6.41,
+    "modifiers": [
+      "coding classes kids"
+    ],
+    "topKeywords": [
+      {
+        "id": 35123,
+        "query": "best coding classes near me for kids",
+        "rank": 9.1,
+        "opportunityScore": 14,
+        "commercialScore": 5,
+        "competitionScore": 4,
+        "modifier": "coding classes kids"
+      },
+      {
+        "id": 35106,
+        "query": "best coding classes for kids near me",
+        "rank": 9.1,
+        "opportunityScore": 14,
+        "commercialScore": 5,
+        "competitionScore": 4,
+        "modifier": "coding classes kids"
+      }
+    ]
+  },
+  {
+    "niche": "education",
+    "baseTopic": "entri coding course",
+    "count": 1,
+    "avgRank": 9.5,
+    "decisionScore": 6.3,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 35175,
+        "query": "entri coding course review",
+        "rank": 9.5,
+        "opportunityScore": 15,
+        "commercialScore": 5,
+        "competitionScore": 5,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "education",
+    "baseTopic": "property development course",
+    "count": 1,
+    "avgRank": 9.5,
+    "decisionScore": 6.3,
+    "modifiers": [
+      "uk"
+    ],
+    "topKeywords": [
+      {
+        "id": 35143,
+        "query": "best property development course uk",
+        "rank": 9.5,
+        "opportunityScore": 15,
+        "commercialScore": 5,
+        "competitionScore": 5,
+        "modifier": "uk"
+      }
+    ]
+  },
+  {
+    "niche": "education",
+    "baseTopic": "coding ninjas courses",
+    "count": 1,
+    "avgRank": 9.5,
+    "decisionScore": 6.3,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 35171,
+        "query": "coding ninjas courses review",
+        "rank": 9.5,
+        "opportunityScore": 15,
+        "commercialScore": 5,
+        "competitionScore": 5,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "education",
+    "baseTopic": "android development course",
+    "count": 1,
+    "avgRank": 9.5,
+    "decisionScore": 6.3,
+    "modifiers": [
+      "udemy"
+    ],
+    "topKeywords": [
+      {
+        "id": 35145,
+        "query": "best android development course udemy",
+        "rank": 9.5,
+        "opportunityScore": 15,
+        "commercialScore": 5,
+        "competitionScore": 5,
+        "modifier": "udemy"
+      }
+    ]
+  },
+  {
+    "niche": "education",
+    "baseTopic": "online course classroom",
+    "count": 1,
+    "avgRank": 9.5,
+    "decisionScore": 6.3,
+    "modifiers": [
+      "online course classroom"
+    ],
+    "topKeywords": [
+      {
+        "id": 35608,
+        "query": "online course vs classroom",
+        "rank": 9.5,
+        "opportunityScore": 15,
+        "commercialScore": 5,
+        "competitionScore": 5,
+        "modifier": "online course classroom"
+      }
+    ]
+  },
+  {
+    "niche": "education",
+    "baseTopic": "courses coding",
+    "count": 1,
+    "avgRank": 9.5,
+    "decisionScore": 6.3,
+    "modifiers": [
+      "courses coding"
+    ],
+    "topKeywords": [
+      {
+        "id": 35088,
+        "query": "best courses in coding",
+        "rank": 9.5,
+        "opportunityScore": 15,
+        "commercialScore": 5,
+        "competitionScore": 5,
+        "modifier": "courses coding"
+      }
+    ]
+  },
+  {
+    "niche": "education",
+    "baseTopic": "coding course job",
+    "count": 1,
+    "avgRank": 9.5,
+    "decisionScore": 6.3,
+    "modifiers": [
+      "coding course job"
+    ],
+    "topKeywords": [
+      {
+        "id": 35098,
+        "query": "best coding course for job",
+        "rank": 9.5,
+        "opportunityScore": 15,
+        "commercialScore": 5,
+        "competitionScore": 5,
+        "modifier": "coding course job"
+      }
+    ]
+  },
+  {
+    "niche": "education",
+    "baseTopic": "personal development courses",
+    "count": 1,
+    "avgRank": 9.5,
+    "decisionScore": 6.3,
+    "modifiers": [
+      "udemy"
+    ],
+    "topKeywords": [
+      {
+        "id": 35141,
+        "query": "best personal development courses udemy",
+        "rank": 9.5,
+        "opportunityScore": 15,
+        "commercialScore": 5,
+        "competitionScore": 5,
+        "modifier": "udemy"
+      }
+    ]
+  },
+  {
+    "niche": "education",
+    "baseTopic": "full stack developer",
+    "count": 1,
+    "avgRank": 9.5,
+    "decisionScore": 6.3,
+    "modifiers": [
+      "course udemy"
+    ],
+    "topKeywords": [
+      {
+        "id": 35146,
+        "query": "best full stack developer course udemy",
+        "rank": 9.5,
+        "opportunityScore": 15,
+        "commercialScore": 5,
+        "competitionScore": 5,
+        "modifier": "course udemy"
+      }
+    ]
+  },
+  {
+    "niche": "health",
+    "baseTopic": "daily mental health",
+    "count": 2,
+    "avgRank": 8.7,
+    "decisionScore": 6.17,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 34954,
+        "query": "best free apps for daily mental health",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      },
+      {
+        "id": 34951,
+        "query": "best daily mental health app",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "crypto",
+    "baseTopic": "crypto hardware wallet",
+    "count": 2,
+    "avgRank": 8.7,
+    "decisionScore": 6.17,
+    "modifiers": [
+      "2025",
+      "india"
+    ],
+    "topKeywords": [
+      {
+        "id": 35262,
+        "query": "best crypto hardware wallet 2025",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "2025"
+      },
+      {
+        "id": 35264,
+        "query": "best crypto hardware wallet in india",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "india"
+      }
+    ]
+  },
+  {
+    "niche": "finance",
+    "baseTopic": "money management",
+    "count": 2,
+    "avgRank": 8.7,
+    "decisionScore": 6.17,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 28863,
+        "query": "money management apps reviews",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      },
+      {
+        "id": 28717,
+        "query": "best money management apps",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "finance",
+    "baseTopic": "budgeting europe",
+    "count": 2,
+    "avgRank": 8.7,
+    "decisionScore": 6.17,
+    "modifiers": [
+      "budgeting europe"
+    ],
+    "topKeywords": [
+      {
+        "id": 34730,
+        "query": "best budgeting app europe",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "budgeting europe"
+      },
+      {
+        "id": 34735,
+        "query": "best budgeting app europe reddit",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "budgeting europe"
+      }
+    ]
+  },
+  {
+    "niche": "travel",
+    "baseTopic": "cheapest flight booking",
+    "count": 2,
+    "avgRank": 8.7,
+    "decisionScore": 6.17,
+    "modifiers": [
+      "quora",
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 34634,
+        "query": "cheapest flight booking app quora",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "quora"
+      },
+      {
+        "id": 34642,
+        "query": "cheapest flight booking app reddit",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "travel",
+    "baseTopic": "flight ticket booking",
+    "count": 2,
+    "avgRank": 8.7,
+    "decisionScore": 6.17,
+    "modifiers": [
+      "general",
+      "which is"
+    ],
+    "topKeywords": [
+      {
+        "id": 34506,
+        "query": "flight ticket booking app best",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      },
+      {
+        "id": 34577,
+        "query": "flight ticket booking which app is best",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "which is"
+      }
+    ]
+  },
+  {
+    "niche": "travel",
+    "baseTopic": "which flight booking",
+    "count": 2,
+    "avgRank": 8.7,
+    "decisionScore": 6.17,
+    "modifiers": [
+      "is",
+      "is cheapest"
+    ],
+    "topKeywords": [
+      {
+        "id": 34575,
+        "query": "which flight booking app is best",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "is"
+      },
+      {
+        "id": 34576,
+        "query": "which flight booking app is cheapest",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "is cheapest"
+      }
+    ]
+  },
+  {
+    "niche": "health",
+    "baseTopic": "mental illness housing",
+    "count": 1,
+    "avgRank": 9.1,
+    "decisionScore": 6.06,
+    "modifiers": [
+      "programs"
+    ],
+    "topKeywords": [
+      {
+        "id": 34972,
+        "query": "best mental illness housing programs near me",
+        "rank": 9.1,
+        "opportunityScore": 14,
+        "commercialScore": 5,
+        "competitionScore": 4,
+        "modifier": "programs"
+      }
+    ]
+  },
+  {
+    "niche": "health",
+    "baseTopic": "mental health outpatient",
+    "count": 1,
+    "avgRank": 9.1,
+    "decisionScore": 6.06,
+    "modifiers": [
+      "programs"
+    ],
+    "topKeywords": [
+      {
+        "id": 34999,
+        "query": "best mental health outpatient programs near me",
+        "rank": 9.1,
+        "opportunityScore": 14,
+        "commercialScore": 5,
+        "competitionScore": 4,
+        "modifier": "programs"
+      }
+    ]
+  },
+  {
+    "niche": "health",
+    "baseTopic": "weight loss supplements",
+    "count": 1,
+    "avgRank": 9.1,
+    "decisionScore": 6.06,
+    "modifiers": [
+      "uk"
+    ],
+    "topKeywords": [
+      {
+        "id": 5554,
+        "query": "best weight loss supplements uk reviews",
+        "rank": 9.1,
+        "opportunityScore": 14,
+        "commercialScore": 5,
+        "competitionScore": 4,
+        "modifier": "uk"
+      }
+    ]
+  },
+  {
+    "niche": "health",
+    "baseTopic": "mental health programs",
+    "count": 1,
+    "avgRank": 9.1,
+    "decisionScore": 6.06,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 34994,
+        "query": "best mental health programs near me",
+        "rank": 9.1,
+        "opportunityScore": 14,
+        "commercialScore": 5,
+        "competitionScore": 4,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "health",
+    "baseTopic": "iop mental health",
+    "count": 1,
+    "avgRank": 9.1,
+    "decisionScore": 6.06,
+    "modifiers": [
+      "programs"
+    ],
+    "topKeywords": [
+      {
+        "id": 35000,
+        "query": "best iop mental health programs near me",
+        "rank": 9.1,
+        "opportunityScore": 14,
+        "commercialScore": 5,
+        "competitionScore": 4,
+        "modifier": "programs"
+      }
+    ]
+  },
+  {
+    "niche": "education",
+    "baseTopic": "course ui design",
+    "count": 1,
+    "avgRank": 9.1,
+    "decisionScore": 6.06,
+    "modifiers": [
+      "course ui design"
+    ],
+    "topKeywords": [
+      {
+        "id": 33816,
+        "query": "course app ui design",
+        "rank": 9.1,
+        "opportunityScore": 14,
+        "commercialScore": 5,
+        "competitionScore": 4,
+        "modifier": "course ui design"
+      }
+    ]
+  },
+  {
+    "niche": "education",
+    "baseTopic": "coding classes fees",
+    "count": 1,
+    "avgRank": 9.1,
+    "decisionScore": 6.06,
+    "modifiers": [
+      "coding classes fees"
+    ],
+    "topKeywords": [
+      {
+        "id": 35122,
+        "query": "best coding classes near me with fees",
+        "rank": 9.1,
+        "opportunityScore": 14,
+        "commercialScore": 5,
+        "competitionScore": 4,
+        "modifier": "coding classes fees"
+      }
+    ]
+  },
+  {
+    "niche": "education",
+    "baseTopic": "coding academy",
+    "count": 1,
+    "avgRank": 9.1,
+    "decisionScore": 6.06,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 35120,
+        "query": "best coding academy near me",
+        "rank": 9.1,
+        "opportunityScore": 14,
+        "commercialScore": 5,
+        "competitionScore": 4,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "education",
+    "baseTopic": "coding classes",
+    "count": 1,
+    "avgRank": 9.1,
+    "decisionScore": 6.06,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 35121,
+        "query": "best coding classes near me",
+        "rank": 9.1,
+        "opportunityScore": 14,
+        "commercialScore": 5,
+        "competitionScore": 4,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "crypto",
+    "baseTopic": "crypto investment calculator",
+    "count": 1,
+    "avgRank": 9.1,
+    "decisionScore": 6.06,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 34140,
+        "query": "crypto investment calculator app",
+        "rank": 9.1,
+        "opportunityScore": 14,
+        "commercialScore": 5,
+        "competitionScore": 4,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "finance",
+    "baseTopic": "money management calculator",
+    "count": 1,
+    "avgRank": 9.1,
+    "decisionScore": 6.06,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 28730,
+        "query": "money management calculator app",
+        "rank": 9.1,
+        "opportunityScore": 14,
+        "commercialScore": 5,
+        "competitionScore": 4,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "finance",
+    "baseTopic": "budgeting desktop software",
+    "count": 1,
+    "avgRank": 9.1,
+    "decisionScore": 6.06,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 34723,
+        "query": "best budgeting desktop software",
+        "rank": 9.1,
+        "opportunityScore": 14,
+        "commercialScore": 5,
+        "competitionScore": 4,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "finance",
+    "baseTopic": "budget laptop software",
+    "count": 1,
+    "avgRank": 9.1,
+    "decisionScore": 6.06,
+    "modifiers": [
+      "budget laptop software developer"
+    ],
+    "topKeywords": [
+      {
+        "id": 34720,
+        "query": "best budget laptop for software developer",
+        "rank": 9.1,
+        "opportunityScore": 14,
+        "commercialScore": 5,
+        "competitionScore": 4,
+        "modifier": "budget laptop software developer"
+      }
+    ]
+  },
+  {
+    "niche": "health",
+    "baseTopic": "mental health bpd",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "mental health bpd"
+    ],
+    "topKeywords": [
+      {
+        "id": 34938,
+        "query": "best mental health app for bpd",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "mental health bpd"
+      }
+    ]
+  },
+  {
+    "niche": "health",
+    "baseTopic": "mental health help",
     "count": 1,
     "avgRank": 8.7,
     "decisionScore": 5.82,
@@ -910,8 +1176,218 @@
     ],
     "topKeywords": [
       {
-        "id": 17391,
-        "query": "best language mobile apps",
+        "id": 15457,
+        "query": "best mental health help apps",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "health",
+    "baseTopic": "social media mental",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "social media mental health"
+    ],
+    "topKeywords": [
+      {
+        "id": 35028,
+        "query": "best social media apps for mental health",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "social media mental health"
+      }
+    ]
+  },
+  {
+    "niche": "health",
+    "baseTopic": "mental health tracking",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 35035,
+        "query": "best mental health tracking apps reddit",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "health",
+    "baseTopic": "your mental health",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 35047,
+        "query": "best apps for your mental health",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "health",
+    "baseTopic": "self care kids",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "self care kids"
+    ],
+    "topKeywords": [
+      {
+        "id": 31376,
+        "query": "best self care apps for kids",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "self care kids"
+      }
+    ]
+  },
+  {
+    "niche": "health",
+    "baseTopic": "mental health journaling",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 34985,
+        "query": "best mental health journaling app",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "health",
+    "baseTopic": "dating mental health",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "dating mental health"
+    ],
+    "topKeywords": [
+      {
+        "id": 34953,
+        "query": "best dating apps for mental health",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "dating mental health"
+      }
+    ]
+  },
+  {
+    "niche": "health",
+    "baseTopic": "mental health meditation",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 34992,
+        "query": "best mental health meditation apps",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "health",
+    "baseTopic": "mental health improvement",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 34981,
+        "query": "best mental health improvement apps",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "health",
+    "baseTopic": "phone mental health",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "phone mental health"
+    ],
+    "topKeywords": [
+      {
+        "id": 35016,
+        "query": "best phone apps for mental health",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "phone mental health"
+      }
+    ]
+  },
+  {
+    "niche": "health",
+    "baseTopic": "mental health support",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 35024,
+        "query": "best mental health support apps",
         "rank": 8.7,
         "opportunityScore": 13,
         "commercialScore": 5,
@@ -943,22 +1419,22 @@
   },
   {
     "niche": "education",
-    "baseTopic": "language learning youtube",
+    "baseTopic": "language learning vietnamese",
     "count": 1,
     "avgRank": 8.7,
     "decisionScore": 5.82,
     "modifiers": [
-      "language learning youtube"
+      "language learning vietnamese"
     ],
     "topKeywords": [
       {
-        "id": 17489,
-        "query": "best language learning apps youtube",
+        "id": 17470,
+        "query": "best language learning apps vietnamese",
         "rank": 8.7,
         "opportunityScore": 13,
         "commercialScore": 5,
         "competitionScore": 3,
-        "modifier": "language learning youtube"
+        "modifier": "language learning vietnamese"
       }
     ]
   },
@@ -985,106 +1461,22 @@
   },
   {
     "niche": "education",
-    "baseTopic": "language exchange japan",
+    "baseTopic": "apple developer academy",
     "count": 1,
-    "avgRank": 8.3,
-    "decisionScore": 5.58,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
     "modifiers": [
-      "language exchange japan"
+      "uc"
     ],
     "topKeywords": [
       {
-        "id": 17364,
-        "query": "language exchange apps japan",
-        "rank": 8.3,
-        "opportunityScore": 12,
+        "id": 35184,
+        "query": "apple developer academy uc reviews",
+        "rank": 8.7,
+        "opportunityScore": 13,
         "commercialScore": 5,
-        "competitionScore": 2,
-        "modifier": "language exchange japan"
-      }
-    ]
-  },
-  {
-    "niche": "education",
-    "baseTopic": "good language exchange",
-    "count": 1,
-    "avgRank": 8.3,
-    "decisionScore": 5.58,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 17317,
-        "query": "good language exchange apps",
-        "rank": 8.3,
-        "opportunityScore": 12,
-        "commercialScore": 5,
-        "competitionScore": 2,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "travel",
-    "baseTopic": "travel hacks",
-    "count": 8,
-    "avgRank": 6.1,
-    "decisionScore": 5.57,
-    "modifiers": [
-      "andy cantu lux",
-      "philippines",
-      "cheap hotels",
-      "cheap europe",
-      "japan",
-      "lux",
-      "uk"
-    ],
-    "topKeywords": [
-      {
-        "id": 4200,
-        "query": "andy cantu lux travel hacks review",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "andy cantu lux"
-      },
-      {
-        "id": 4190,
-        "query": "travel hacks philippines reviews",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "philippines"
-      },
-      {
-        "id": 4115,
-        "query": "travel hacks cheap hotels",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "cheap hotels"
-      },
-      {
-        "id": 4085,
-        "query": "cheap travel hacks europe",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "cheap europe"
-      },
-      {
-        "id": 4135,
-        "query": "best travel hacks for japan",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "japan"
+        "competitionScore": 3,
+        "modifier": "uc"
       }
     ]
   },
@@ -1092,1375 +1484,944 @@
     "niche": "crypto",
     "baseTopic": "bitcoin wallet",
     "count": 1,
-    "avgRank": 7.9,
-    "decisionScore": 5.34,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
     "modifiers": [
-      "general"
+      "kids"
     ],
     "topKeywords": [
       {
-        "id": 27071,
-        "query": "bitcoin wallet app",
-        "rank": 7.9,
-        "opportunityScore": 11,
+        "id": 35293,
+        "query": "best bitcoin wallet for kids",
+        "rank": 8.7,
+        "opportunityScore": 13,
         "commercialScore": 5,
-        "competitionScore": 1,
-        "modifier": "general"
+        "competitionScore": 3,
+        "modifier": "kids"
       }
     ]
   },
   {
-    "niche": "health",
-    "baseTopic": "mental health help",
-    "count": 3,
-    "avgRank": 6.7,
-    "decisionScore": 5.22,
+    "niche": "crypto",
+    "baseTopic": "crypto kaun sa",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "crypto kaun sa hai"
+    ],
+    "topKeywords": [
+      {
+        "id": 35294,
+        "query": "best crypto app kaun sa hai",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "crypto kaun sa hai"
+      }
+    ]
+  },
+  {
+    "niche": "crypto",
+    "baseTopic": "crypto exchange kraken",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
     "modifiers": [
       "general"
     ],
     "topKeywords": [
       {
-        "id": 15457,
-        "query": "best mental health help apps",
+        "id": 35288,
+        "query": "best crypto exchange kraken",
         "rank": 8.7,
         "opportunityScore": 13,
         "commercialScore": 5,
         "competitionScore": 3,
         "modifier": "general"
-      },
-      {
-        "id": 15451,
-        "query": "mental health help apps free",
-        "rank": 5.7,
-        "opportunityScore": 9,
-        "commercialScore": 3,
-        "competitionScore": 3,
-        "modifier": "general"
-      },
-      {
-        "id": 15450,
-        "query": "mental health help apps",
-        "rank": 5.7,
-        "opportunityScore": 9,
-        "commercialScore": 3,
-        "competitionScore": 3,
-        "modifier": "general"
       }
     ]
   },
   {
-    "niche": "education",
-    "baseTopic": "online xero courses",
-    "count": 3,
-    "avgRank": 6.5,
-    "decisionScore": 5.1,
+    "niche": "crypto",
+    "baseTopic": "crypto game",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
     "modifiers": [
-      "general",
-      "australia",
-      "uk"
-    ],
-    "topKeywords": [
-      {
-        "id": 5198,
-        "query": "online xero courses free",
-        "rank": 6.5,
-        "opportunityScore": 11,
-        "commercialScore": 3,
-        "competitionScore": 5,
-        "modifier": "general"
-      },
-      {
-        "id": 5202,
-        "query": "online xero courses australia",
-        "rank": 6.5,
-        "opportunityScore": 11,
-        "commercialScore": 3,
-        "competitionScore": 5,
-        "modifier": "australia"
-      },
-      {
-        "id": 5203,
-        "query": "online xero courses uk",
-        "rank": 6.5,
-        "opportunityScore": 11,
-        "commercialScore": 3,
-        "competitionScore": 5,
-        "modifier": "uk"
-      }
-    ]
-  },
-  {
-    "niche": "health",
-    "baseTopic": "intermittent fasting calorie",
-    "count": 3,
-    "avgRank": 6.1,
-    "decisionScore": 4.86,
-    "modifiers": [
-      "intermittent fasting calorie restriction",
-      "intermittent fasting calorie deficit"
-    ],
-    "topKeywords": [
-      {
-        "id": 16273,
-        "query": "intermittent fasting vs calorie restriction",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "intermittent fasting calorie restriction"
-      },
-      {
-        "id": 16276,
-        "query": "intermittent fasting vs calorie deficit reddit",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "intermittent fasting calorie deficit"
-      },
-      {
-        "id": 16269,
-        "query": "intermittent fasting vs calorie deficit",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "intermittent fasting calorie deficit"
-      }
-    ]
-  },
-  {
-    "niche": "health",
-    "baseTopic": "keto diet calculator",
-    "count": 2,
-    "avgRank": 6.3,
-    "decisionScore": 4.73,
-    "modifiers": [
-      "charlie foundation",
       "general"
     ],
     "topKeywords": [
       {
-        "id": 15841,
-        "query": "keto diet calculator charlie foundation",
-        "rank": 6.5,
-        "opportunityScore": 11,
-        "commercialScore": 3,
-        "competitionScore": 5,
-        "modifier": "charlie foundation"
-      },
-      {
-        "id": 15839,
-        "query": "keto diet calculator",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "health",
-    "baseTopic": "weight loss calculator",
-    "count": 2,
-    "avgRank": 6.3,
-    "decisionScore": 4.73,
-    "modifiers": [
-      "timeline",
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 2031,
-        "query": "weight loss calculator timeline",
-        "rank": 6.5,
-        "opportunityScore": 11,
-        "commercialScore": 3,
-        "competitionScore": 5,
-        "modifier": "timeline"
-      },
-      {
-        "id": 2022,
-        "query": "weight loss calculator",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
+        "id": 35252,
+        "query": "best crypto game app",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
         "modifier": "general"
       }
     ]
   },
   {
     "niche": "crypto",
-    "baseTopic": "ai crypto trading",
-    "count": 2,
-    "avgRank": 6.1,
-    "decisionScore": 4.61,
+    "baseTopic": "crypto hard wallet",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
     "modifiers": [
-      "bots 2026",
-      "bots"
+      "2025"
     ],
     "topKeywords": [
       {
-        "id": 13648,
-        "query": "best ai crypto trading bots of 2026",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "bots 2026"
-      },
-      {
-        "id": 13584,
-        "query": "best ai crypto trading bots",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "bots"
+        "id": 35263,
+        "query": "best crypto hard wallet 2025",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "2025"
       }
     ]
   },
   {
     "niche": "crypto",
-    "baseTopic": "trading bots crypto",
-    "count": 2,
-    "avgRank": 6.1,
-    "decisionScore": 4.61,
+    "baseTopic": "bitcoin investment singapore",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
     "modifiers": [
-      "trading bots crypto"
+      "bitcoin investment singapore"
     ],
     "topKeywords": [
       {
-        "id": 13631,
-        "query": "best trading bots in crypto",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "trading bots crypto"
-      },
+        "id": 34227,
+        "query": "best bitcoin investment app singapore",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "bitcoin investment singapore"
+      }
+    ]
+  },
+  {
+    "niche": "crypto",
+    "baseTopic": "crypto exchange hong",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "kong"
+    ],
+    "topKeywords": [
       {
-        "id": 13611,
-        "query": "best trading bots for crypto",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "trading bots crypto"
+        "id": 35260,
+        "query": "best crypto exchange hong kong",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "kong"
+      }
+    ]
+  },
+  {
+    "niche": "crypto",
+    "baseTopic": "crypto journal",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 35277,
+        "query": "best crypto journal app",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "crypto",
+    "baseTopic": "crypto exchange jordan",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "crypto exchange jordan"
+    ],
+    "topKeywords": [
+      {
+        "id": 35283,
+        "query": "best crypto exchange in jordan",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "crypto exchange jordan"
+      }
+    ]
+  },
+  {
+    "niche": "crypto",
+    "baseTopic": "crypto japan",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "crypto japan"
+    ],
+    "topKeywords": [
+      {
+        "id": 35282,
+        "query": "best crypto app in japan",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "crypto japan"
+      }
+    ]
+  },
+  {
+    "niche": "crypto",
+    "baseTopic": "crypto exchange no",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "kyc"
+    ],
+    "topKeywords": [
+      {
+        "id": 35292,
+        "query": "best crypto exchange no kyc",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "kyc"
+      }
+    ]
+  },
+  {
+    "niche": "crypto",
+    "baseTopic": "crypto investment canada",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "crypto investment canada"
+    ],
+    "topKeywords": [
+      {
+        "id": 34141,
+        "query": "best crypto investment app canada",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "crypto investment canada"
+      }
+    ]
+  },
+  {
+    "niche": "crypto",
+    "baseTopic": "cryptogram game",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 35253,
+        "query": "best cryptogram game app",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "crypto",
+    "baseTopic": "crypto investment uk",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "crypto investment uk"
+    ],
+    "topKeywords": [
+      {
+        "id": 34237,
+        "query": "best crypto investment app uk",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "crypto investment uk"
+      }
+    ]
+  },
+  {
+    "niche": "crypto",
+    "baseTopic": "crypto exchange australia",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 35192,
+        "query": "best crypto exchange australia",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "finance",
+    "baseTopic": "budgeting linux",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "budgeting linux"
+    ],
+    "topKeywords": [
+      {
+        "id": 34797,
+        "query": "best budgeting app linux",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "budgeting linux"
+      }
+    ]
+  },
+  {
+    "niche": "finance",
+    "baseTopic": "finance kids",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "finance kids"
+    ],
+    "topKeywords": [
+      {
+        "id": 34788,
+        "query": "best finance apps for kids",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "finance kids"
+      }
+    ]
+  },
+  {
+    "niche": "finance",
+    "baseTopic": "budget keep track",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "budget keep track spending"
+    ],
+    "topKeywords": [
+      {
+        "id": 34787,
+        "query": "best budget app to keep track of spending",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "budget keep track spending"
+      }
+    ]
+  },
+  {
+    "niche": "finance",
+    "baseTopic": "budgeting joint accounts",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "budgeting joint accounts"
+    ],
+    "topKeywords": [
+      {
+        "id": 34778,
+        "query": "best budgeting app for joint accounts",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "budgeting joint accounts"
+      }
+    ]
+  },
+  {
+    "niche": "finance",
+    "baseTopic": "finance knowledge",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 34785,
+        "query": "best finance knowledge apps",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "finance",
+    "baseTopic": "budgeting like ynab",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "budgeting like ynab"
+    ],
+    "topKeywords": [
+      {
+        "id": 34796,
+        "query": "best budgeting app like ynab",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "budgeting like ynab"
+      }
+    ]
+  },
+  {
+    "niche": "finance",
+    "baseTopic": "budgeting debt",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 34722,
+        "query": "best budgeting debt app",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "finance",
+    "baseTopic": "budget dubai",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "budget dubai"
+    ],
+    "topKeywords": [
+      {
+        "id": 34721,
+        "query": "best budget app dubai",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "budget dubai"
+      }
+    ]
+  },
+  {
+    "niche": "finance",
+    "baseTopic": "budgeting wall street",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "budgeting wall street journal"
+    ],
+    "topKeywords": [
+      {
+        "id": 34776,
+        "query": "best budgeting app wall street journal",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "budgeting wall street journal"
+      }
+    ]
+  },
+  {
+    "niche": "finance",
+    "baseTopic": "budget holiday",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 34762,
+        "query": "best budget holiday apps",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "finance",
+    "baseTopic": "budgeting like mint",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "budgeting like mint"
+    ],
+    "topKeywords": [
+      {
+        "id": 34795,
+        "query": "best budgeting app like mint reddit",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "budgeting like mint"
+      }
+    ]
+  },
+  {
+    "niche": "finance",
+    "baseTopic": "budget dating",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 34719,
+        "query": "best budget dating app",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "finance",
+    "baseTopic": "monarch budgeting rocket",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "monarch budgeting rocket money"
+    ],
+    "topKeywords": [
+      {
+        "id": 27298,
+        "query": "monarch budgeting app vs rocket money",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "monarch budgeting rocket money"
+      }
+    ]
+  },
+  {
+    "niche": "finance",
+    "baseTopic": "copilot budgeting monarch",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "copilot budgeting monarch"
+    ],
+    "topKeywords": [
+      {
+        "id": 27297,
+        "query": "copilot budgeting app vs monarch",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "copilot budgeting monarch"
       }
     ]
   },
   {
     "niche": "travel",
-    "baseTopic": "haunted places tours",
-    "count": 2,
-    "avgRank": 6.1,
-    "decisionScore": 4.61,
-    "modifiers": [
-      "general",
-      "haunted places tours"
-    ],
-    "topKeywords": [
-      {
-        "id": 11147,
-        "query": "haunted places tours near me",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      },
-      {
-        "id": 11150,
-        "query": "haunted places with tours near me",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "haunted places tours"
-      }
-    ]
-  },
-  {
-    "niche": "health",
-    "baseTopic": "weight loss timeline",
+    "baseTopic": "air ticket booking",
     "count": 1,
-    "avgRank": 6.5,
-    "decisionScore": 4.5,
-    "modifiers": [
-      "calculator"
-    ],
-    "topKeywords": [
-      {
-        "id": 2186,
-        "query": "weight loss timeline calculator",
-        "rank": 6.5,
-        "opportunityScore": 11,
-        "commercialScore": 3,
-        "competitionScore": 5,
-        "modifier": "calculator"
-      }
-    ]
-  },
-  {
-    "niche": "health",
-    "baseTopic": "weight loss time",
-    "count": 1,
-    "avgRank": 6.5,
-    "decisionScore": 4.5,
-    "modifiers": [
-      "calculator"
-    ],
-    "topKeywords": [
-      {
-        "id": 2185,
-        "query": "weight loss time calculator",
-        "rank": 6.5,
-        "opportunityScore": 11,
-        "commercialScore": 3,
-        "competitionScore": 5,
-        "modifier": "calculator"
-      }
-    ]
-  },
-  {
-    "niche": "health",
-    "baseTopic": "weight loss nutrition",
-    "count": 1,
-    "avgRank": 6.5,
-    "decisionScore": 4.5,
-    "modifiers": [
-      "calculator"
-    ],
-    "topKeywords": [
-      {
-        "id": 2124,
-        "query": "weight loss nutrition calculator",
-        "rank": 6.5,
-        "opportunityScore": 11,
-        "commercialScore": 3,
-        "competitionScore": 5,
-        "modifier": "calculator"
-      }
-    ]
-  },
-  {
-    "niche": "health",
-    "baseTopic": "weight loss based",
-    "count": 1,
-    "avgRank": 6.5,
-    "decisionScore": 4.5,
-    "modifiers": [
-      "calories calculator"
-    ],
-    "topKeywords": [
-      {
-        "id": 2020,
-        "query": "weight loss based on calories calculator",
-        "rank": 6.5,
-        "opportunityScore": 11,
-        "commercialScore": 3,
-        "competitionScore": 5,
-        "modifier": "calories calculator"
-      }
-    ]
-  },
-  {
-    "niche": "health",
-    "baseTopic": "weight loss goal",
-    "count": 1,
-    "avgRank": 6.5,
-    "decisionScore": 4.5,
-    "modifiers": [
-      "calculator"
-    ],
-    "topKeywords": [
-      {
-        "id": 2070,
-        "query": "weight loss goal calculator",
-        "rank": 6.5,
-        "opportunityScore": 11,
-        "commercialScore": 3,
-        "competitionScore": 5,
-        "modifier": "calculator"
-      }
-    ]
-  },
-  {
-    "niche": "education",
-    "baseTopic": "online zoology courses",
-    "count": 1,
-    "avgRank": 6.5,
-    "decisionScore": 4.5,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
     "modifiers": [
       "general"
     ],
     "topKeywords": [
       {
-        "id": 5223,
-        "query": "online zoology courses free",
-        "rank": 6.5,
-        "opportunityScore": 11,
-        "commercialScore": 3,
-        "competitionScore": 5,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "education",
-    "baseTopic": "learning platforms similar",
-    "count": 1,
-    "avgRank": 6.5,
-    "decisionScore": 4.5,
-    "modifiers": [
-      "coursera"
-    ],
-    "topKeywords": [
-      {
-        "id": 16728,
-        "query": "learning platforms similar to coursera",
-        "rank": 6.5,
-        "opportunityScore": 11,
-        "commercialScore": 3,
-        "competitionScore": 5,
-        "modifier": "coursera"
-      }
-    ]
-  },
-  {
-    "niche": "education",
-    "baseTopic": "learning platforms like",
-    "count": 1,
-    "avgRank": 6.5,
-    "decisionScore": 4.5,
-    "modifiers": [
-      "coursera"
-    ],
-    "topKeywords": [
-      {
-        "id": 16598,
-        "query": "learning platforms like coursera",
-        "rank": 6.5,
-        "opportunityScore": 11,
-        "commercialScore": 3,
-        "competitionScore": 5,
-        "modifier": "coursera"
-      }
-    ]
-  },
-  {
-    "niche": "education",
-    "baseTopic": "online learning it",
-    "count": 1,
-    "avgRank": 6.5,
-    "decisionScore": 4.5,
-    "modifiers": [
-      "courses"
-    ],
-    "topKeywords": [
-      {
-        "id": 5083,
-        "query": "online learning it courses",
-        "rank": 6.5,
-        "opportunityScore": 11,
-        "commercialScore": 3,
-        "competitionScore": 5,
-        "modifier": "courses"
-      }
-    ]
-  },
-  {
-    "niche": "crypto",
-    "baseTopic": "blockchain analysis tools",
-    "count": 1,
-    "avgRank": 6.5,
-    "decisionScore": 4.5,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 13019,
-        "query": "best blockchain analysis tools",
-        "rank": 6.5,
-        "opportunityScore": 11,
-        "commercialScore": 3,
-        "competitionScore": 5,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "finance",
-    "baseTopic": "personal finance online",
-    "count": 1,
-    "avgRank": 6.5,
-    "decisionScore": 4.5,
-    "modifiers": [
-      "course"
-    ],
-    "topKeywords": [
-      {
-        "id": 3663,
-        "query": "personal finance online course",
-        "rank": 6.5,
-        "opportunityScore": 11,
-        "commercialScore": 3,
-        "competitionScore": 5,
-        "modifier": "course"
-      }
-    ]
-  },
-  {
-    "niche": "finance",
-    "baseTopic": "credit cards easy",
-    "count": 2,
-    "avgRank": 5.7,
-    "decisionScore": 4.37,
-    "modifiers": [
-      "get approved",
-      "approval"
-    ],
-    "topKeywords": [
-      {
-        "id": 1576,
-        "query": "credit cards easy to get approved",
-        "rank": 5.7,
-        "opportunityScore": 9,
-        "commercialScore": 3,
+        "id": 34505,
+        "query": "air ticket booking best app",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
         "competitionScore": 3,
-        "modifier": "get approved"
-      },
-      {
-        "id": 1573,
-        "query": "credit cards easy approval",
-        "rank": 5.7,
-        "opportunityScore": 9,
-        "commercialScore": 3,
-        "competitionScore": 3,
-        "modifier": "approval"
-      }
-    ]
-  },
-  {
-    "niche": "health",
-    "baseTopic": "meal prep uk",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 3220,
-        "query": "meal prep uk best",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "health",
-    "baseTopic": "intermittent fasting omad",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "intermittent fasting omad"
-    ],
-    "topKeywords": [
-      {
-        "id": 16274,
-        "query": "intermittent fasting vs omad",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "intermittent fasting omad"
-      }
-    ]
-  },
-  {
-    "niche": "health",
-    "baseTopic": "intermittent fasting small",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "intermittent fasting small meals"
-    ],
-    "topKeywords": [
-      {
-        "id": 16270,
-        "query": "intermittent fasting vs small meals",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "intermittent fasting small meals"
-      }
-    ]
-  },
-  {
-    "niche": "health",
-    "baseTopic": "weight loss ozempic",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "mounjaro"
-    ],
-    "topKeywords": [
-      {
-        "id": 2139,
-        "query": "weight loss ozempic vs mounjaro",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "mounjaro"
-      }
-    ]
-  },
-  {
-    "niche": "health",
-    "baseTopic": "weight loss",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 2122,
-        "query": "weight loss near me",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "health",
-    "baseTopic": "essential sleep hacks",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 15304,
-        "query": "essential sleep hacks reviews",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "health",
-    "baseTopic": "intermittent fasting long",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "intermittent fasting long fasting"
-    ],
-    "topKeywords": [
-      {
-        "id": 16271,
-        "query": "intermittent fasting vs long fasting",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "intermittent fasting long fasting"
-      }
-    ]
-  },
-  {
-    "niche": "crypto",
-    "baseTopic": "3commas crypto trading",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "bots"
-    ],
-    "topKeywords": [
-      {
-        "id": 13667,
-        "query": "3commas crypto trading bots review",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "bots"
-      }
-    ]
-  },
-  {
-    "niche": "crypto",
-    "baseTopic": "bitcoin mining calculator",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 127,
-        "query": "bitcoin mining calculator",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "crypto",
-    "baseTopic": "defi calculator",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 13093,
-        "query": "defi calculator",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "crypto",
-    "baseTopic": "bitcoin calculator",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 28,
-        "query": "bitcoin calculator",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "crypto",
-    "baseTopic": "crypto trading ai",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "bots"
-    ],
-    "topKeywords": [
-      {
-        "id": 13570,
-        "query": "best crypto trading ai bots",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "bots"
-      }
-    ]
-  },
-  {
-    "niche": "crypto",
-    "baseTopic": "defi traditional finance",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "defi traditional finance"
-    ],
-    "topKeywords": [
-      {
-        "id": 13288,
-        "query": "defi vs traditional finance",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "defi traditional finance"
-      }
-    ]
-  },
-  {
-    "niche": "crypto",
-    "baseTopic": "ethereum mining calculator",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 12632,
-        "query": "ethereum mining calculator",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "crypto",
-    "baseTopic": "nft marketplace by",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "volume"
-    ],
-    "topKeywords": [
-      {
-        "id": 13533,
-        "query": "top nft marketplace by volume",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "volume"
-      }
-    ]
-  },
-  {
-    "niche": "crypto",
-    "baseTopic": "open source crypto",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "trading bots"
-    ],
-    "topKeywords": [
-      {
-        "id": 13647,
-        "query": "best open source crypto trading bots",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "trading bots"
-      }
-    ]
-  },
-  {
-    "niche": "crypto",
-    "baseTopic": "defi yield calculator",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 13315,
-        "query": "defi yield calculator",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "crypto",
-    "baseTopic": "blockchain tools",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 13027,
-        "query": "best blockchain tools",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "crypto",
-    "baseTopic": "bitcoin course",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 26,
-        "query": "bitcoin course",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "crypto",
-    "baseTopic": "nft marketplace 10",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "nft marketplace 10"
-    ],
-    "topKeywords": [
-      {
-        "id": 13509,
-        "query": "nft marketplace top 10",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "nft marketplace 10"
-      }
-    ]
-  },
-  {
-    "niche": "crypto",
-    "baseTopic": "crypto hodl portfolio",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 4839,
-        "query": "best crypto hodl portfolio",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "crypto",
-    "baseTopic": "crypto holders portfolio",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 4832,
-        "query": "top crypto holders portfolio",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "finance",
-    "baseTopic": "personal finance corporate",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "personal finance corporate finance"
-    ],
-    "topKeywords": [
-      {
-        "id": 3733,
-        "query": "personal finance vs corporate finance",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "personal finance corporate finance"
-      }
-    ]
-  },
-  {
-    "niche": "finance",
-    "baseTopic": "credit cards travel",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "credit cards travel"
-    ],
-    "topKeywords": [
-      {
-        "id": 1547,
-        "query": "credit cards best for travel",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "credit cards travel"
-      }
-    ]
-  },
-  {
-    "niche": "finance",
-    "baseTopic": "personal finance business",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "personal finance business finance"
-    ],
-    "topKeywords": [
-      {
-        "id": 3736,
-        "query": "personal finance vs business finance",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "personal finance business finance"
-      }
-    ]
-  },
-  {
-    "niche": "finance",
-    "baseTopic": "credit cards uk",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 1734,
-        "query": "credit cards uk best",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "finance",
-    "baseTopic": "personal finance calculator",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 3550,
-        "query": "personal finance calculator",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "finance",
-    "baseTopic": "investments calculator",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 14433,
-        "query": "investments calculator",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "finance",
-    "baseTopic": "personal finance financial",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "personal finance financial literacy"
-    ],
-    "topKeywords": [
-      {
-        "id": 3732,
-        "query": "personal finance vs financial literacy",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "personal finance financial literacy"
-      }
-    ]
-  },
-  {
-    "niche": "finance",
-    "baseTopic": "personal finance accounting",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "personal finance accounting"
-    ],
-    "topKeywords": [
-      {
-        "id": 3738,
-        "query": "personal finance vs accounting",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "personal finance accounting"
-      }
-    ]
-  },
-  {
-    "niche": "finance",
-    "baseTopic": "saving money strategies",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 14985,
-        "query": "best saving money strategies",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "finance",
-    "baseTopic": "personal finance jobs",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 3621,
-        "query": "personal finance jobs near me",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "finance",
-    "baseTopic": "personal finance course",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 3546,
-        "query": "personal finance course",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "finance",
-    "baseTopic": "credit cards rewards",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "credit cards rewards"
-    ],
-    "topKeywords": [
-      {
-        "id": 1543,
-        "query": "credit cards best rewards",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "credit cards rewards"
-      }
-    ]
-  },
-  {
-    "niche": "finance",
-    "baseTopic": "investments jobs",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 14508,
-        "query": "investments jobs near me",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "general"
-      }
-    ]
-  },
-  {
-    "niche": "finance",
-    "baseTopic": "personal finance wealth",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "personal finance wealth management"
-    ],
-    "topKeywords": [
-      {
-        "id": 3737,
-        "query": "personal finance vs wealth management",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "personal finance wealth management"
-      }
-    ]
-  },
-  {
-    "niche": "finance",
-    "baseTopic": "investments growth calculator",
-    "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
-    "modifiers": [
-      "general"
-    ],
-    "topKeywords": [
-      {
-        "id": 14479,
-        "query": "investments growth calculator",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
         "modifier": "general"
       }
     ]
   },
   {
     "niche": "travel",
-    "baseTopic": "tours haunted places",
+    "baseTopic": "flight booking quora",
     "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
     "modifiers": [
-      "tours haunted places"
+      "flight booking quora"
     ],
     "topKeywords": [
       {
-        "id": 11148,
-        "query": "tours of haunted places near me",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "tours haunted places"
+        "id": 34635,
+        "query": "best flight booking app quora",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "flight booking quora"
       }
     ]
   },
   {
     "niche": "travel",
-    "baseTopic": "flights honolulu cheap",
+    "baseTopic": "how buy cheaper",
     "count": 1,
-    "avgRank": 6.1,
-    "decisionScore": 4.26,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
     "modifiers": [
-      "flights honolulu cheap"
+      "how buy cheaper flights vpn"
     ],
     "topKeywords": [
       {
-        "id": 22522,
-        "query": "flights to honolulu cheap",
-        "rank": 6.1,
-        "opportunityScore": 10,
-        "commercialScore": 3,
-        "competitionScore": 4,
-        "modifier": "flights honolulu cheap"
+        "id": 36804,
+        "query": "how to buy cheaper flights vpn",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "how buy cheaper flights vpn"
+      }
+    ]
+  },
+  {
+    "niche": "travel",
+    "baseTopic": "how get cheaper",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "how get cheaper flight prices"
+    ],
+    "topKeywords": [
+      {
+        "id": 36745,
+        "query": "how to get cheaper flight prices",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "how get cheaper flight prices"
+      }
+    ]
+  },
+  {
+    "niche": "travel",
+    "baseTopic": "book flights",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 34507,
+        "query": "book flights best app",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "travel",
+    "baseTopic": "flight booking singapore",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "flight booking singapore"
+    ],
+    "topKeywords": [
+      {
+        "id": 34654,
+        "query": "best flight booking app singapore",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "flight booking singapore"
+      }
+    ]
+  },
+  {
+    "niche": "travel",
+    "baseTopic": "booking flight",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 34502,
+        "query": "best apps for booking flight",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "travel",
+    "baseTopic": "book flights cheap",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 34516,
+        "query": "book flights cheap app",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "travel",
+    "baseTopic": "flight booking philippines",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "flight booking philippines"
+    ],
+    "topKeywords": [
+      {
+        "id": 34632,
+        "query": "best flight booking app philippines",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "flight booking philippines"
+      }
+    ]
+  },
+  {
+    "niche": "travel",
+    "baseTopic": "flight booking india",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "flight booking india"
+    ],
+    "topKeywords": [
+      {
+        "id": 34510,
+        "query": "flight booking best app india",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "flight booking india"
+      }
+    ]
+  },
+  {
+    "niche": "travel",
+    "baseTopic": "flight booking malaysia",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "flight booking malaysia"
+    ],
+    "topKeywords": [
+      {
+        "id": 34610,
+        "query": "best flight booking app malaysia",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "flight booking malaysia"
+      }
+    ]
+  },
+  {
+    "niche": "travel",
+    "baseTopic": "flight tickets cheap",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 34515,
+        "query": "flight tickets cheap app",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "travel",
+    "baseTopic": "flight ticket",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 34503,
+        "query": "flight ticket app best",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "travel",
+    "baseTopic": "flight booking",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "general"
+    ],
+    "topKeywords": [
+      {
+        "id": 34639,
+        "query": "best flight booking apps reddit",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "general"
+      }
+    ]
+  },
+  {
+    "niche": "travel",
+    "baseTopic": "flight booking cheap",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "flight booking cheap"
+    ],
+    "topKeywords": [
+      {
+        "id": 34622,
+        "query": "flight booking apps cheap",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "flight booking cheap"
+      }
+    ]
+  },
+  {
+    "niche": "travel",
+    "baseTopic": "flight booking cheapest",
+    "count": 1,
+    "avgRank": 8.7,
+    "decisionScore": 5.82,
+    "modifiers": [
+      "flight booking cheapest"
+    ],
+    "topKeywords": [
+      {
+        "id": 34512,
+        "query": "flight booking apps cheapest",
+        "rank": 8.7,
+        "opportunityScore": 13,
+        "commercialScore": 5,
+        "competitionScore": 3,
+        "modifier": "flight booking cheapest"
       }
     ]
   }

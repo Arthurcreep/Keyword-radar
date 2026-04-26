@@ -1,0 +1,416 @@
+{
+  "seeds": [
+    {
+      "value": "budgeting apps",
+      "niche": "finance"
+    },
+    {
+      "value": "expense tracker",
+      "niche": "finance"
+    },
+    {
+      "value": "personal finance apps",
+      "niche": "finance"
+    },
+    {
+      "value": "money management apps",
+      "niche": "finance"
+    },
+    {
+      "value": "best budgeting apps 2026",
+      "niche": "finance"
+    },
+    {
+      "value": "budgeting apps with ai",
+      "niche": "finance"
+    },
+    {
+      "value": "budgeting apps review",
+      "niche": "finance"
+    },
+    {
+      "value": "budgeting apps for students",
+      "niche": "finance"
+    },
+    {
+      "value": "how to manage money app",
+      "niche": "finance"
+    },
+    {
+      "value": "mental health apps",
+      "niche": "health"
+    },
+    {
+      "value": "therapy apps",
+      "niche": "health"
+    },
+    {
+      "value": "self care apps",
+      "niche": "health"
+    },
+    {
+      "value": "best mental health apps 2026",
+      "niche": "health"
+    },
+    {
+      "value": "mental health apps ai",
+      "niche": "health"
+    },
+    {
+      "value": "meditation apps",
+      "niche": "health"
+    },
+    {
+      "value": "sleep tracker apps",
+      "niche": "health"
+    },
+    {
+      "value": "wellness apps",
+      "niche": "health"
+    },
+    {
+      "value": "ai wellness coach",
+      "niche": "health"
+    },
+    {
+      "value": "coding courses",
+      "niche": "education"
+    },
+    {
+      "value": "online courses",
+      "niche": "education"
+    },
+    {
+      "value": "best coding courses for beginners",
+      "niche": "education"
+    },
+    {
+      "value": "how to learn coding online",
+      "niche": "education"
+    },
+    {
+      "value": "best online courses 2026",
+      "niche": "education"
+    },
+    {
+      "value": "crypto wallet",
+      "niche": "crypto"
+    },
+    {
+      "value": "best crypto wallet 2026",
+      "niche": "crypto"
+    },
+    {
+      "value": "crypto portfolio tracker",
+      "niche": "crypto"
+    },
+    {
+      "value": "cheap flights",
+      "niche": "travel"
+    },
+    {
+      "value": "flight booking apps",
+      "niche": "travel"
+    },
+    {
+      "value": "best travel apps 2026",
+      "niche": "travel"
+    },
+    {
+      "value": "hookup apps",
+      "niche": "adult"
+    },
+    {
+      "value": "dating apps",
+      "niche": "adult"
+    },
+    {
+      "value": "best hookup apps 2026",
+      "niche": "adult"
+    },
+    {
+      "value": "casual dating apps",
+      "niche": "adult"
+    },
+    {
+      "value": "sex apps",
+      "niche": "adult"
+    },
+    {
+      "value": "car maintenance apps",
+      "niche": "car"
+    },
+    {
+      "value": "best car maintenance apps",
+      "niche": "car"
+    },
+    {
+      "value": "electric car apps",
+      "niche": "ev"
+    },
+    {
+      "value": "ev charging apps",
+      "niche": "ev"
+    },
+    {
+      "value": "fitness apps",
+      "niche": "fitness"
+    },
+    {
+      "value": "workout apps",
+      "niche": "fitness"
+    },
+    {
+      "value": "best fitness apps 2026",
+      "niche": "fitness"
+    },
+    {
+      "value": "home workout apps",
+      "niche": "fitness"
+    },
+    {
+      "value": "ai workout planner",
+      "niche": "fitness"
+    },
+    {
+      "value": "diet tracker apps",
+      "niche": "fitness"
+    },
+    {
+      "value": "productivity apps",
+      "niche": "productivity"
+    },
+    {
+      "value": "todo list apps",
+      "niche": "productivity"
+    },
+    {
+      "value": "best productivity apps 2026",
+      "niche": "productivity"
+    },
+    {
+      "value": "habit tracker apps",
+      "niche": "productivity"
+    },
+    {
+      "value": "ai productivity tools",
+      "niche": "productivity"
+    },
+    {
+      "value": "mobile games",
+      "niche": "gaming"
+    },
+    {
+      "value": "best mobile games 2026",
+      "niche": "gaming"
+    },
+    {
+      "value": "casual games",
+      "niche": "gaming"
+    },
+    {
+      "value": "fantasy sports apps",
+      "niche": "gaming"
+    },
+    {
+      "value": "period tracker apps",
+      "niche": "femtech"
+    },
+    {
+      "value": "pregnancy tracker apps",
+      "niche": "femtech"
+    },
+    {
+      "value": "parenting apps",
+      "niche": "parenting"
+    },
+    {
+      "value": "baby tracker apps",
+      "niche": "parenting"
+    },
+    {
+      "value": "senior care apps",
+      "niche": "senior"
+    },
+    {
+      "value": "pet care apps",
+      "niche": "pet"
+    },
+    {
+      "value": "food delivery apps",
+      "niche": "food"
+    },
+    {
+      "value": "meal planner apps",
+      "niche": "food"
+    },
+    {
+      "value": "real estate apps",
+      "niche": "realestate"
+    },
+    {
+      "value": "shopping apps",
+      "niche": "shopping"
+    },
+    {
+      "value": "ar shopping apps",
+      "niche": "shopping"
+    },
+    {
+      "value": "ai tools",
+      "niche": "ai"
+    },
+    {
+      "value": "ai apps 2026",
+      "niche": "ai"
+    },
+    {
+      "value": "best ai apps",
+      "niche": "ai"
+    },
+    {
+      "value": "ai chatbots",
+      "niche": "ai"
+    },
+    {
+      "value": "ai content generator",
+      "niche": "ai"
+    },
+    {
+      "value": "social media apps",
+      "niche": "social"
+    },
+    {
+      "value": "creator apps",
+      "niche": "creator"
+    },
+    {
+      "value": "short video apps",
+      "niche": "social"
+    },
+    {
+      "value": "music streaming apps",
+      "niche": "music"
+    },
+    {
+      "value": "podcast apps",
+      "niche": "music"
+    },
+    {
+      "value": "entertainment apps",
+      "niche": "entertainment"
+    },
+    {
+      "value": "streaming apps",
+      "niche": "entertainment"
+    },
+    {
+      "value": "ride hailing apps",
+      "niche": "ondemand"
+    },
+    {
+      "value": "grocery delivery apps",
+      "niche": "ondemand"
+    },
+    {
+      "value": "delivery apps",
+      "niche": "ondemand"
+    },
+    {
+      "value": "vpn apps",
+      "niche": "utilities"
+    },
+    {
+      "value": "password manager apps",
+      "niche": "utilities"
+    },
+    {
+      "value": "privacy apps",
+      "niche": "utilities"
+    },
+    {
+      "value": "news apps",
+      "niche": "news"
+    },
+    {
+      "value": "weather apps",
+      "niche": "news"
+    },
+    {
+      "value": "navigation apps",
+      "niche": "navigation"
+    },
+    {
+      "value": "maps apps",
+      "niche": "navigation"
+    },
+    {
+      "value": "photo editing apps",
+      "niche": "photo"
+    },
+    {
+      "value": "video editing apps",
+      "niche": "photo"
+    },
+    {
+      "value": "beauty apps",
+      "niche": "beauty"
+    },
+    {
+      "value": "skincare apps",
+      "niche": "beauty"
+    },
+    {
+      "value": "ar apps",
+      "niche": "arvr"
+    },
+    {
+      "value": "vr apps",
+      "niche": "arvr"
+    },
+    {
+      "value": "super apps",
+      "niche": "superapps"
+    },
+    {
+      "value": "freelance apps",
+      "niche": "jobs"
+    },
+    {
+      "value": "job search apps",
+      "niche": "jobs"
+    },
+    {
+      "value": "ebook apps",
+      "niche": "books"
+    },
+    {
+      "value": "sports apps",
+      "niche": "sports"
+    },
+    {
+      "value": "iot apps",
+      "niche": "iot"
+    },
+    {
+      "value": "sustainability apps",
+      "niche": "sustainability"
+    },
+    {
+      "value": "eco friendly apps",
+      "niche": "sustainability"
+    },
+    {
+      "value": "voice apps",
+      "niche": "voice"
+    },
+    {
+      "value": "low code apps",
+      "niche": "lowcode"
+    },
+    {
+      "value": "pwa apps",
+      "niche": "pwa"
+    }
+  ]
+}
