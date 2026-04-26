@@ -1,0 +1,248 @@
+{
+  "seeds": [
+    {
+      "value": "bitcoin",
+      "niche": "crypto"
+    },
+    {
+      "value": "ethereum",
+      "niche": "crypto"
+    },
+    {
+      "value": "crypto wallet",
+      "niche": "crypto"
+    },
+    {
+      "value": "blockchain tools",
+      "niche": "crypto"
+    },
+    {
+      "value": "defi",
+      "niche": "crypto"
+    },
+    {
+      "value": "NFT marketplace",
+      "niche": "crypto"
+    },
+    {
+      "value": "crypto trading bots",
+      "niche": "crypto"
+    },
+    {
+      "value": "credit cards",
+      "niche": "finance"
+    },
+    {
+      "value": "personal loans",
+      "niche": "finance"
+    },
+    {
+      "value": "budgeting apps",
+      "niche": "finance"
+    },
+    {
+      "value": "investments",
+      "niche": "finance"
+    },
+    {
+      "value": "stock trading",
+      "niche": "finance"
+    },
+    {
+      "value": "saving strategies",
+      "niche": "finance"
+    },
+    {
+      "value": "weight loss",
+      "niche": "health"
+    },
+    {
+      "value": "sleep hacks",
+      "niche": "health"
+    },
+    {
+      "value": "mental health apps",
+      "niche": "health"
+    },
+    {
+      "value": "fitness trackers",
+      "niche": "health"
+    },
+    {
+      "value": "keto diet",
+      "niche": "health"
+    },
+    {
+      "value": "intermittent fasting",
+      "niche": "health"
+    },
+    {
+      "value": "online courses",
+      "niche": "education"
+    },
+    {
+      "value": "learning platforms",
+      "niche": "education"
+    },
+    {
+      "value": "tutorials",
+      "niche": "education"
+    },
+    {
+      "value": "coding courses",
+      "niche": "education"
+    },
+    {
+      "value": "language apps",
+      "niche": "education"
+    },
+    {
+      "value": "skill certifications",
+      "niche": "education"
+    },
+    {
+      "value": "dating apps",
+      "niche": "dating"
+    },
+    {
+      "value": "online dating",
+      "niche": "dating"
+    },
+    {
+      "value": "matchmaking",
+      "niche": "dating"
+    },
+    {
+      "value": "niche dating",
+      "niche": "dating"
+    },
+    {
+      "value": "speed dating",
+      "niche": "dating"
+    },
+    {
+      "value": "dating advice",
+      "niche": "dating"
+    },
+    {
+      "value": "AI tools",
+      "niche": "ai"
+    },
+    {
+      "value": "chatbots",
+      "niche": "ai"
+    },
+    {
+      "value": "AI image generators",
+      "niche": "ai"
+    },
+    {
+      "value": "text generators",
+      "niche": "ai"
+    },
+    {
+      "value": "AI assistants",
+      "niche": "ai"
+    },
+    {
+      "value": "machine learning APIs",
+      "niche": "ai"
+    },
+    {
+      "value": "PC gaming setup",
+      "niche": "gaming"
+    },
+    {
+      "value": "game guides",
+      "niche": "gaming"
+    },
+    {
+      "value": "streaming tools",
+      "niche": "gaming"
+    },
+    {
+      "value": "gaming accessories",
+      "niche": "gaming"
+    },
+    {
+      "value": "esports tournaments",
+      "niche": "gaming"
+    },
+    {
+      "value": "gaming chairs",
+      "niche": "gaming"
+    },
+    {
+      "value": "skincare routine",
+      "niche": "beauty"
+    },
+    {
+      "value": "makeup tips",
+      "niche": "beauty"
+    },
+    {
+      "value": "hair care",
+      "niche": "beauty"
+    },
+    {
+      "value": "cosmetic tools",
+      "niche": "beauty"
+    },
+    {
+      "value": "anti-aging products",
+      "niche": "beauty"
+    },
+    {
+      "value": "nail art",
+      "niche": "beauty"
+    },
+    {
+      "value": "travel hacks",
+      "niche": "travel"
+    },
+    {
+      "value": "cheap flights",
+      "niche": "travel"
+    },
+    {
+      "value": "adventure travel",
+      "niche": "travel"
+    },
+    {
+      "value": "travel guides",
+      "niche": "travel"
+    },
+    {
+      "value": "backpacking",
+      "niche": "travel"
+    },
+    {
+      "value": "city guides",
+      "niche": "travel"
+    },
+    {
+      "value": "adult toys",
+      "niche": "adult"
+    },
+    {
+      "value": "niche adult content",
+      "niche": "adult"
+    },
+    {
+      "value": "cosplay",
+      "niche": "adult"
+    },
+    {
+      "value": "dating",
+      "niche": "adult"
+    },
+    {
+      "value": "erotic literature",
+      "niche": "adult"
+    },
+    {
+      "value": "lingerie",
+      "niche": "adult"
+    }
+  ]
+}
